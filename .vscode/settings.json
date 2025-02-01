@@ -1,0 +1,53 @@
+{
+    "workbench.colorTheme": "Monokai Pro",
+    "files.autoSave": "onFocusChange",
+    "editor.minimap.enabled": true,
+    "workbench.statusBar.visible": true,
+    "workbench.colorCustomizations": {
+      "statusBar.background": "#333333",
+      "statusBar.noFolderBackground": "#333333",
+      "statusBar.debuggingBackground": "#263238"
+    },
+    "editor.fontSize": 16,
+    "css.validate": false,
+    "scss.validate": false,
+    "less.validate": false,
+    "editor.wordWrap": "on",
+    "liveSassCompile.settings.autoprefix": [],
+    "liveSassCompile.settings.formats": [
+        {
+            "format": "compressed",
+            "extensionName": ".css",
+            "savePath": "./assets/css/"
+        }
+    ],
+    "liveSassCompile.settings.generateMap": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.startupEditor": "none",
+    "git.autofetch": true,
+    "git.enableSmartCommit": true,
+    "editor.codeActionsOnSave": null,
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "workbench.iconTheme": "Monokai Pro Icons",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false,
+    "todohighlight.isCaseSensitive": true,
+    "liveSassCompile.settings.forceBaseDirectory": "",
+    "liveSassCompile.settings.includeItems": [
+    ],
+    "terminal.external.windowsExec": "C:\\Program Files\\Git\\git-bash.exe",
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "settingsSync.ignoredSettings": [
+    
+    ],
+    "liveServer.settings.host": "localhost",
+    "liveServer.settings.port": 81,
+    "liveServer.settings.root": "C:/wamp64/www",
+    //"liveServer.settings.AdvanceCustomBrowserCmdLine": "chrome --disable-web-security --user-data-dir=\"C:\\Program Files\\Google\\Chrome\\Application\" --disable-site-isolation-trials",
+    "[php]": {
+        "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+    }
+    
+  }
+  
