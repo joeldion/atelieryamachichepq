@@ -1,0 +1,211 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: L'atelier Yamachiche P.Q. WordPress Theme\n"
+"POT-Creation-Date: 2025-02-16 08:30-0400\n"
+"PO-Revision-Date: 2025-05-19 15:34-0400\n"
+"Last-Translator: Joël Dion <joel.dion@mrc-maskinonge.qc.ca>\n"
+"Language-Team: Joël Dion <info@joeldion.com>\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: .\n"
+
+# ############
+# WooCommerce
+# ############
+msgid "Alphabetical, A to Z"
+msgstr "Alphabétique, de A à Z"
+
+msgid "Alphabetical, Z to A"
+msgstr "Alphabétique, de Z à A"
+
+msgid "Price: low to high"
+msgstr "Prix croissant"
+
+msgid "Price: high to low"
+msgstr "Prix décroissant"
+
+msgid "Product no.:"
+msgstr "No. produit :"
+
+msgid "Categorie(s):"
+msgstr "Catégorie(s) :"
+
+msgid "Share"
+msgstr "Partager"
+
+msgid "Item description"
+msgstr "Description de l'article"
+
+msgid "Specifications"
+msgstr "Caractéristiques"
+
+msgid "Width:"
+msgstr "Largeur&nbsp;:"
+
+msgid "Height:"
+msgstr "Hauteur&nbsp;:"
+
+msgid "Length:"
+msgstr "Longueur&nbsp;:"
+
+msgid "in"
+msgstr "po"
+
+msgid "Cart"
+msgstr "Panier"
+
+msgid "View product"
+msgstr "Voir le produit"
+
+msgctxt "Order noun"
+msgid "Order"
+msgstr "Commande"
+
+msgid "Place order"
+msgstr "Passer la commande"
+
+msgid "Billing contact info"
+msgstr "Coordonnées de facturation"
+
+msgid "E.g.: Place the package in front of the door."
+msgstr "Ex. : Laisser le colis devant la porte."
+
+msgid "Taxes and shipping costs will be calculated at checkout."
+msgstr "Les taxes et les frais de livraison seront calculés lors de la commande."
+
+msgid "All rights reserved."
+msgstr "Tous droits réservés."
+
+msgid "Sorry, the requested page is not available or has been removed."
+msgstr "Nous sommes désolés, mais il semblerait que la page demandée ne soit pas disponible ou n'existe plus."
+
+msgid "404: Page Not Found"
+msgstr "404 : Page introuvable"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Our partners"
+msgstr "Nos partenaires"
+
+msgid ":"
+msgstr "&nbsp;:"
+
+msgid "Order number:"
+msgstr "Numéro de commande :"
+
+msgid "Date:"
+msgstr "Date :"
+
+msgid "Total:"
+msgstr "Total :"
+
+msgid "Payment method:"
+msgstr "Moyen de paiement :"
+
+msgid "Email:"
+msgstr "Courriel :"
+
+msgid "Note:"
+msgstr "Note :"
+
+msgctxt "Purchase"
+msgid "Order"
+msgstr "Commande"
+
+msgid "Add Address"
+msgstr "Ajouter une adresse"
+
+msgid "Edit Address"
+msgstr "Modifier l'adresse"
+
+msgid "My Account"
+msgstr "Mon compte"
+
+msgid "Get in touch with us to find the best delivery solution for you."
+msgstr "Communiquez avec nous pour trouver la meilleure solution de livraison pour vous."
+
+msgid "Works"
+msgstr "Réalisations"
+
+msgid "Subtitle"
+msgstr "Sous-titre"
+
+msgid "Page Subtitle"
+msgstr "Sous-titre de la page"
+
+msgid "Button Text"
+msgstr "Texte du bouton"
+
+msgid "Button Link"
+msgstr "Lien du bouton"
+
+msgid "milliseconds"
+msgstr "millisecondes"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "Introduction Text"
+msgstr "Texte d'introduction"
+
+msgid "User Guide"
+msgstr "Guide d'utilisateur"
+
+msgid "This site collects certain personal information related to location, login credentials, and forms. For more details, please consult our "
+msgstr "Ce site collecte certains renseignements personnels relatifs à la localisation, les témoins de connexion et les formulaires. Pour en savoir plus, consultez notre "
+
+msgid "I accept"
+msgstr "J'accepte"
+
+msgid "I decline"
+msgstr "Je refuse"
+
+# ########
+# Carousel
+# ########
+msgid "Carousel"
+msgstr "Carrousel"
+
+msgid "Carousel Settings"
+msgstr "Paramètres du carrousel"
+
+msgid "Slide duration"
+msgstr "Durée de la diapositive"
+
+msgid "Slide transition duration"
+msgstr "Durée de transition de la diapositive"
+
+msgctxt "Slide name"
+msgid "Slide"
+msgid_plural "Slides"
+msgstr[0] "Diapositive"
+msgstr[1] "Diapositives"
+
+msgid "Add Slide"
+msgstr "Ajouter une diapositive"
+
+msgid "Edit Slide"
+msgstr "Modifier la diapositive"
+
+msgid "New Slide"
+msgstr "Nouvelle diapositive"
+
+msgid "All Slides"
+msgstr "Toutes les diapositives"
+
+msgid "View Slide"
+msgstr "Voir la diapositive"
+
+msgid "Search Slides"
+msgstr "Rechercher des diapositives"
+
+msgid "No Slides found"
+msgstr "Aucune diapositive trouvée"
+
+msgid "No Slides found in trash"
+msgstr "Aucune diapositive trouvée dans la corbeille"

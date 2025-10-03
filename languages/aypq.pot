@@ -1,0 +1,211 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: L'atelier Yamachiche P.Q. WordPress Theme\n"
+"POT-Creation-Date: 2025-02-16 08:30-0400\n"
+"PO-Revision-Date: 2025-02-16 08:30-0400\n"
+"Last-Translator: Joël Dion <info@joeldion.com>\n"
+"Language-Team: Joël Dion <info@joeldion.com>\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.5.2\n"
+"X-Poedit-Basepath: .\n"
+
+#############
+# WooCommerce
+#############
+msgid "Alphabetical, A to Z"
+msgstr ""
+
+msgid "Alphabetical, Z to A"
+msgstr ""
+
+msgid "Sort by price: low to high"
+msgstr ""
+
+msgid "Sort by price: high to low"
+msgstr ""
+
+msgid "Product no.:"
+msgstr ""
+
+msgid "Categorie(s):"
+msgstr ""
+
+msgid "Share"
+msgstr ""
+
+msgid "Item description"
+msgstr ""
+
+msgid "Specifications"
+msgstr ""
+
+msgid "Width:"
+msgstr ""
+
+msgid "Height:"
+msgstr ""
+
+msgid "Length:"
+msgstr ""
+
+msgid "in"
+msgstr ""
+
+msgid "Cart"
+msgstr ""
+
+msgid "View product"
+msgstr ""
+
+msgctxt "Order noun"
+msgid "Order"
+msgstr ""
+
+msgid "Place order"
+msgstr ""
+
+msgid "Billing contact info"
+msgstr ""
+
+msgid "E.g.: Place the package in front of the door."
+msgstr ""
+
+msgid "Taxes and shipping costs will be calculated at checkout."
+msgstr ""
+
+msgid "All rights reserved."
+msgstr ""
+
+msgid "Sorry, the requested page is not available or has been removed."
+msgstr ""
+
+msgid "404: Page Not Found"
+msgstr ""
+
+msgid "Quantity"
+msgstr ""
+
+msgid "Our partners"
+msgstr ""
+
+msgid ":"
+msgstr ""
+
+msgid "Order number:"
+msgstr ""
+
+msgid "Date:"
+msgstr ""
+
+msgid "Total:"
+msgstr ""
+
+msgid "Payment method:"
+msgstr ""
+
+msgid "Email:"
+msgstr ""
+
+msgid "Note:"
+msgstr ""
+
+msgctxt "Purchase"
+msgid "Order"
+msgstr ""
+
+msgid "Add Address"
+msgstr ""
+
+msgid "Edit Address"
+msgstr ""
+
+msgid "My Account"
+msgstr ""
+
+msgid "Get in touch with us to find the best delivery solution for you."
+msgstr ""
+
+msgid "Works"
+msgstr ""
+
+msgid "Subtitle"
+msgstr ""
+
+msgid "Page Subtitle"
+msgstr ""
+
+msgid "Button Link"
+msgstr ""
+
+msgid "Button Link"
+msgstr ""
+
+msgid "milliseconds"
+msgstr ""
+
+msgid "Introduction"
+msgstr ""
+
+msgid "Introduction Text"
+msgstr ""
+
+msgid "User Guide"
+msgstr ""
+
+msgid "This site collects certain personal information related to location, login credentials, and forms. For more details, please consult our "
+msgstr ""
+
+msgid "I accept"
+msgstr ""
+
+msgid "I decline"
+msgstr ""
+
+# ########
+# Carousel
+# ########
+msgid "Carousel"
+msgstr ""
+
+msgid "Carousel Settings"
+msgstr ""
+
+msgid "Slide duration"
+msgstr ""
+
+msgid "Slide transition duration"
+msgstr ""
+
+msgctxt "Slide name"
+msgid "Slide"
+msgid_plural "Slides"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Add Slide"
+msgstr ""
+
+msgid "Edit Slide"
+msgstr ""
+
+msgid "New Slide"
+msgstr ""
+
+msgid "All Slides"
+msgstr ""
+
+msgid "View Slide"
+msgstr ""
+
+msgid "Search Slides"
+msgstr ""
+
+msgid "No Slides found"
+msgstr ""
+
+msgid "No Slides found in trash"
+msgstr ""
