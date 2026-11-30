@@ -1,11 +1,8 @@
 <?php 
-add_action( 'admin_menu', 'aypq_remove_admin_menus', 10 );
-add_action( 'admin_bar_menu', 'aypq_remove_admin_top_bar_items', 999 );
-add_action( 'init', 'aypq_unregister_post_tags' );
 
 /*
-** Remove Admin Menus 
-*/
+ * Remove Admin Menus 
+ */
 function aypq_remove_admin_menus() {
 
     // Remove for everyone except administrators
@@ -23,10 +20,11 @@ function aypq_remove_admin_menus() {
     remove_menu_page( 'edit-comments.php' );
 
 }
+add_action( 'admin_menu', 'aypq_remove_admin_menus', 10 );
 
 /*
-** Remove Admin Top Bar Items
-*/
+ * Remove Admin Top Bar Items
+ */
 function aypq_remove_admin_top_bar_items( $wp_admin_bar ) {
 
     // Remove for Editors only
@@ -38,13 +36,15 @@ function aypq_remove_admin_top_bar_items( $wp_admin_bar ) {
     }
 
 }
+add_action( 'admin_bar_menu', 'aypq_remove_admin_top_bar_items', 999 );
 
 /*
-** Remove tags support from posts
-*/ 
+ * Remove tags support from posts
+ */ 
 function aypq_unregister_post_tags() {
     unregister_taxonomy_for_object_type( 'post_tag', 'post' );
 }
+add_action( 'init', 'aypq_unregister_post_tags' );
 
 /* 
  * Hide Admin bar for all users except Editors and Administrators 
@@ -77,7 +77,6 @@ function aypq_remove_dashboard_widgets() {
 
 }
 add_action( 'wp_dashboard_setup', 'aypq_remove_dashboard_widgets' );
-
 
 /*
  * Redirect Shop Manager to products after login

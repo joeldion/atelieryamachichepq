@@ -17,13 +17,6 @@ function aypq_custom_woocommerce_body_class( $classes ) {
 }
 add_filter( 'body_class', 'aypq_custom_woocommerce_body_class' );
 
-// function aypq_replace_default_product_class( $classes ) {
-//     $classes = str_replace('product', 'aypq-product', $classes);
-//     return $classes;
-// }
-// add_filter( 'woocommerce_post_class', 'aypq_replace_default_product_class', 10, 2 );
-
-
 /**
  * Product title in the loop
  */

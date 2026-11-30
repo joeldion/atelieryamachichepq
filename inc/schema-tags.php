@@ -1,9 +1,7 @@
 <?php
 /*
- * Generate Schema.org Tags
+ * Generate Schema.org Tags for each product page
  */
-
-add_action( 'wp_head', 'aypq_generate_schema_tags', 10 );
 
 function aypq_generate_schema_tags() {
     
@@ -138,6 +136,6 @@ function aypq_generate_schema_tags() {
 
     echo '<!-- Schema tags generated at: ' . date('Y-m-d H:i:s') . ' -->';
     echo '<script type="application/ld+json">' . json_encode( $schema ) . '</script>';
-   // echo '<script>console.log(' . json_encode( $schema ) . ');</script>';
 
-}   
+}
+add_action( 'wp_head', 'aypq_generate_schema_tags', 10 );

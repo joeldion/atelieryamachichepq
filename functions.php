@@ -12,7 +12,7 @@ defined( 'THEME_BLOCKS' ) or define( 'THEME_BLOCKS', THEME_URL . 'inc/blocks/' )
 defined( 'THEME_IS_DEV' ) or define( 'THEME_IS_DEV', false );
 defined( 'THEME_IS_ADMIN' ) or define( 'THEME_IS_ADMIN', current_user_can( 'administrator' ) );
 defined( 'THEME_IS_EDITOR' ) or define( 'THEME_IS_EDITOR', current_user_can( 'edit_posts' ) );
-defined( 'THEME_VERSION' ) or define( 'THEME_VERSION', '1.1.0.3' );
+defined( 'THEME_VERSION' ) or define( 'THEME_VERSION', '1.1.0.5' );
 defined( 'THEME_FILE_VERSION' ) or define( 'THEME_FILE_VERSION', THEME_IS_ADMIN ? time() : THEME_VERSION );
 defined( 'THEME_JS_EXTENSION' ) or define( 'THEME_JS_EXTENSION', THEME_IS_ADMIN ? '.js' : '.min.js' );
 defined( 'THEME_DOMAIN' ) or define( 'THEME_DOMAIN', 'aypq' );

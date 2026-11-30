@@ -1,4 +1,7 @@
 <?php 
+/*
+ * Enqueue styles and scripts
+ */
 
 function aypq_enqueue_admin() {
     

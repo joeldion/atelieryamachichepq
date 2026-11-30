@@ -23,13 +23,12 @@ function is_mobile() {
 
 }
 
-
 // Simple image uploader for admin settings
 function aypq_image_uploader( $image_id, $image_name, $image_size = 'aypq-page-standard' ) {
 
     $has_image = $image_id > 0 ? true : false;
     $image_preview    = $has_image ? wp_get_attachment_image_url( $image_id, $image_size ) : '';
-    $image_attributes = wp_get_attachment_image_src( $image_id, $image_size );
+    //$image_attributes = wp_get_attachment_image_src( $image_id, $image_size );
     ob_start();
     ?>
     <a href="#" class="media-upload-btn button button-secondary" data-target="<?php echo $image_name; ?>">
