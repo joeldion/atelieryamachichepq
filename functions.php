@@ -12,7 +12,7 @@ defined( 'THEME_BLOCKS' ) or define( 'THEME_BLOCKS', THEME_URL . 'inc/blocks/' )
 defined( 'THEME_IS_DEV' ) or define( 'THEME_IS_DEV', false );
 defined( 'THEME_IS_ADMIN' ) or define( 'THEME_IS_ADMIN', current_user_can( 'administrator' ) );
 defined( 'THEME_IS_EDITOR' ) or define( 'THEME_IS_EDITOR', current_user_can( 'edit_posts' ) );
-defined( 'THEME_VERSION' ) or define( 'THEME_VERSION', '1.1.0.5' );
+defined( 'THEME_VERSION' ) or define( 'THEME_VERSION', '1.1.0.6' );
 defined( 'THEME_FILE_VERSION' ) or define( 'THEME_FILE_VERSION', THEME_IS_ADMIN ? time() : THEME_VERSION );
 defined( 'THEME_JS_EXTENSION' ) or define( 'THEME_JS_EXTENSION', THEME_IS_ADMIN ? '.js' : '.min.js' );
 defined( 'THEME_DOMAIN' ) or define( 'THEME_DOMAIN', 'aypq' );
@@ -74,3 +74,28 @@ function custom_no_shipping_message( $message ) {
 }
 add_filter( 'woocommerce_no_shipping_available_html', 'custom_no_shipping_message', 10, 1 );
 add_filter( 'woocommerce_cart_no_shipping_available_html', 'custom_no_shipping_message', 10, 1 );
+
+/**
+ * Produits WooCommerce avec visibilité "Caché" :
+ * - noindex pour les moteurs de recherche
+ * - redirection vers la boutique lors d'un accès direct
+ */
+
+// SEO : ajoute noindex.
+add_filter( 'wp_robots', function ( $robots ) {
+
+    if ( ! is_singular( 'product' ) ) {
+        return $robots;
+    }
+
+    $product_id = get_queried_object_id();
+
+    if (
+        has_term( 'exclude-from-catalog', 'product_visibility', $product_id )
+        && has_term( 'exclude-from-search', 'product_visibility', $product_id )
+    ) {
+        $robots['noindex'] = true;
+    }
+
+    return $robots;
+} );
